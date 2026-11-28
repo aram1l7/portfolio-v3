@@ -31,11 +31,15 @@ export const dictionary = {
     workItems: [
       {
         title: "GrailPay: B2B payments, US",
-        text: "Designed a B2B payment processor widget in Remix.js that helped US businesses access long-term financing, built the integration SDK, and led end-to-end testing with Jest and Cypress.",
+        text: "Designed a payment processor widget in Remix.js that helped US businesses access long-term financing. Built the integration SDK (setup time from hours to minutes), raised test coverage from ~50% to 95% with Jest and Cypress, and cut API response times from ~1.5s to ~0.8s with Redis caching.",
       },
       {
-        title: "Rentnbuy: SaaS platform",
-        text: "Integrated Stripe billing, built a custom checkout page, and implemented a discount system.",
+        title: "Rentnbuy: property-tech SaaS",
+        text: "Integrated Stripe billing with Laravel Cashier, built a custom checkout page in React, and implemented a discount system.",
+      },
+      {
+        title: "Zaneffi: AI due diligence platform",
+        text: "Built the NestJS backend for AI-powered code analysis and due diligence reports. Cut API response times by 45%, tripled file-processing throughput, and reduced manual report preparation time by 70%.",
       },
     ],
     contactMe: "Contact me",
@@ -71,11 +75,15 @@ export const dictionary = {
     workItems: [
       {
         title: "GrailPay: B2B-платежи, США",
-        text: "Разработал B2B-виджет платёжного процессора на Remix.js, помогавший компаниям из США получать долгосрочное финансирование, создал SDK для интеграции и возглавил end-to-end тестирование на Jest и Cypress.",
+        text: "Разработал виджет платёжного процессора на Remix.js, помогавший компаниям из США получать долгосрочное финансирование. Создал SDK для интеграции (время подключения сократилось с часов до минут), поднял покрытие тестами с ~50% до 95% на Jest и Cypress и сократил время ответа API с ~1,5 с до ~0,8 с с помощью Redis.",
       },
       {
-        title: "Rentnbuy: SaaS-платформа",
-        text: "Интегрировал биллинг Stripe, создал кастомную страницу оплаты и реализовал систему скидок.",
+        title: "Rentnbuy: SaaS для proptech",
+        text: "Интегрировал биллинг Stripe через Laravel Cashier, создал кастомную страницу оплаты на React и реализовал систему скидок.",
+      },
+      {
+        title: "Zaneffi: AI-платформа для due diligence",
+        text: "Создал бэкенд на NestJS для AI-анализа кода и отчётов due diligence. Сократил время ответа API на 45%, утроил пропускную способность обработки файлов и сократил время подготовки отчётов вручную на 70%.",
       },
     ],
     bookCall: "Записаться на ознакомительный звонок",
