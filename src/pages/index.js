@@ -6,11 +6,15 @@ import Link from "next/link";
 import { useRouter } from "next/router";
 import { useEffect, useState } from "react";
 
+const BOOKING_URL = "https://calendar.app.google/SanatZsZWT7nCv6s5";
+
 export default function Home({ initialLang, lang, onChangeLang }) {
   return (
     <>
       <Head>
-        <title>Aram Martirosyan | Full Stack Developer for Fintech & Payments</title>
+        <title>
+          Aram Martirosyan | Full Stack Developer for Fintech & Payments
+        </title>
         <meta
           name="description"
           content="I am Aram Martirosyan, a full stack developer specializing in fintech and payments. I build checkout flows, payment widgets, Stripe integrations, and SDKs with React and Node.js. Open to contract work. Contact me today."
@@ -71,6 +75,16 @@ export default function Home({ initialLang, lang, onChangeLang }) {
 
             <div className="flex flex-col gap-2">
               <p className="font-semibold">{dictionary[lang].contactMe}</p>
+
+              <a
+                href={BOOKING_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-block w-max px-4 py-2 bg-blue-500 text-white rounded-lg hover:bg-blue-700 transition-colors duration-200 shadow-md"
+              >
+                {dictionary[lang].bookCall}
+              </a>
+              
               <p
                 dangerouslySetInnerHTML={{
                   __html: dictionary[lang].contactHtml,
@@ -93,7 +107,9 @@ export default function Home({ initialLang, lang, onChangeLang }) {
         {/* Bottom block: full-width cards */}
         <div className="flex w-full max-w-5xl flex-col gap-10">
           <section className="flex flex-col gap-4">
-            <h2 className="text-xl font-semibold">{dictionary[lang].helpTitle}</h2>
+            <h2 className="text-xl font-semibold">
+              {dictionary[lang].helpTitle}
+            </h2>
             <div className="grid grid-cols-2 lg:grid-cols-1 gap-4">
               {dictionary[lang].helpItems.map((item) => (
                 <div
@@ -108,7 +124,9 @@ export default function Home({ initialLang, lang, onChangeLang }) {
           </section>
 
           <section className="flex flex-col gap-4">
-            <h2 className="text-xl font-semibold">{dictionary[lang].workTitle}</h2>
+            <h2 className="text-xl font-semibold">
+              {dictionary[lang].workTitle}
+            </h2>
             <div className="grid grid-cols-2 lg:grid-cols-1 gap-4">
               {dictionary[lang].workItems.map((item) => (
                 <div

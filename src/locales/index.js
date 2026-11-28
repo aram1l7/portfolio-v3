@@ -1,11 +1,13 @@
 const linkClass = "text-blue-500 underline hover:text-blue-700";
+const WHATSAPP_NUMBER = "37498319009";
+const blank = 'target="_blank" rel="noopener noreferrer"';
 
 export const dictionary = {
   en: {
     name: "Aram Martirosyan",
-    role: "Full Stack Developer for Fintech & Payments",
+    role: "Senior Full Stack Developer for Fintech & Payments",
     aboutMe: "About me",
-    info: "I build payment and checkout experiences for fintech products, from the customer-facing UI to the APIs and SDKs behind them. I have 5+ years of experience with React and Node.js, 2.5+ of them in fintech, across startups and international companies. Open to contract work across frontend, full stack, and backend.",
+    info: "I help fintech and SaaS companies ship payment products: checkout flows, payment widgets, Stripe billing, and the APIs and SDKs behind them. I have 6+ years of experience across the full stack (React, Node.js, NestJS, PostgreSQL), including a B2B payment processor at GrailPay that helped US businesses access long-term financing. I focus on fast checkout, reliable APIs, and well-tested code. Open to contract and full-time roles.",
     helpTitle: "What I can help with",
     helpItems: [
       {
@@ -37,7 +39,8 @@ export const dictionary = {
       },
     ],
     contactMe: "Contact me",
-    contactHtml: `To discuss a project, you can drop me an <a class="${linkClass}" href="mailto:aram18m@gmail.com">email</a>, or message me on <a class="${linkClass}" href="https://t.me/arammartirosyaan" target="_blank" rel="noopener noreferrer">Telegram</a> or <a class="${linkClass}" href="https://linkedin.com/in/arammartirosyann" target="_blank" rel="noopener noreferrer">LinkedIn</a>.`,
+    bookCall: "Book an intro call",
+    contactHtml: `Or reach me directly: <a class="${linkClass}" href="mailto:aram18m@gmail.com">Email</a> · <a class="${linkClass}" href="https://wa.me/${WHATSAPP_NUMBER}" ${blank}>WhatsApp</a> · <a class="${linkClass}" href="https://t.me/arammartirosyaan" ${blank}>Telegram</a> · <a class="${linkClass}" href="https://linkedin.com/in/arammartirosyann" ${blank}>LinkedIn</a>`,
     footerText: "Aram Martirosyan. All rights reserved.",
   },
   ru: {
@@ -75,8 +78,9 @@ export const dictionary = {
         text: "Интегрировал биллинг Stripe, создал кастомную страницу оплаты и реализовал систему скидок.",
       },
     ],
+    bookCall: "Записаться на ознакомительный звонок",
     contactMe: "Связаться со мной",
-    contactHtml: `Чтобы обсудить проект, напишите мне на <a class="${linkClass}" href="mailto:aram18m@gmail.com">почту</a>, в <a class="${linkClass}" href="https://t.me/arammartirosyaan" target="_blank" rel="noopener noreferrer">Telegram</a> или <a class="${linkClass}" href="https://linkedin.com/in/arammartirosyann" target="_blank" rel="noopener noreferrer">LinkedIn</a>.`,
+    contactHtml: `Или напишите напрямую: <a class="${linkClass}" href="mailto:aram18m@gmail.com">Почта</a> · <a class="${linkClass}" href="https://wa.me/${WHATSAPP_NUMBER}" ${blank}>WhatsApp</a> · <a class="${linkClass}" href="https://t.me/arammartirosyaan" ${blank}>Telegram</a> · <a class="${linkClass}" href="https://linkedin.com/in/arammartirosyann" ${blank}>LinkedIn</a>`,
     footerText: "Арам Мартиросян. Все права защищены.",
   },
 };
