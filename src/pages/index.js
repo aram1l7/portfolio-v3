@@ -84,7 +84,7 @@ export default function Home({ initialLang, lang, onChangeLang }) {
               >
                 {dictionary[lang].bookCall}
               </a>
-              
+
               <p
                 dangerouslySetInnerHTML={{
                   __html: dictionary[lang].contactHtml,
@@ -92,13 +92,13 @@ export default function Home({ initialLang, lang, onChangeLang }) {
               ></p>
             </div>
             <div>
-              <p className="font-semibold">Resume</p>
+              
               <a
                 href={`/aram_m_resume_${lang}.pdf`}
                 download
-                className="inline-block mt-3 px-4 py-2 bg-blue-500 text-white rounded-lg hover:bg-blue-700 transition-colors duration-200 shadow-md"
+                className="inline-block px-4 py-2 bg-blue-500 text-white rounded-lg hover:bg-blue-700 transition-colors duration-200 shadow-md"
               >
-                {`aram_m_resume_${lang}.pdf`}
+                {dictionary[lang].resume}
               </a>
             </div>
           </section>

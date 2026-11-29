@@ -46,6 +46,7 @@ export const dictionary = {
     bookCall: "Book an intro call",
     contactHtml: `Or reach me directly: <a class="${linkClass}" href="mailto:aram18m@gmail.com">Email</a> · <a class="${linkClass}" href="https://wa.me/${WHATSAPP_NUMBER}" ${blank}>WhatsApp</a> · <a class="${linkClass}" href="https://t.me/arammartirosyaan" ${blank}>Telegram</a> · <a class="${linkClass}" href="https://linkedin.com/in/arammartirosyann" ${blank}>LinkedIn</a>`,
     footerText: "Aram Martirosyan. All rights reserved.",
+    resume: "Download Resume",
   },
   ru: {
     name: "Арам Мартиросян",
@@ -90,5 +91,6 @@ export const dictionary = {
     contactMe: "Связаться со мной",
     contactHtml: `Или напишите напрямую: <a class="${linkClass}" href="mailto:aram18m@gmail.com">Почта</a> · <a class="${linkClass}" href="https://wa.me/${WHATSAPP_NUMBER}" ${blank}>WhatsApp</a> · <a class="${linkClass}" href="https://t.me/arammartirosyaan" ${blank}>Telegram</a> · <a class="${linkClass}" href="https://linkedin.com/in/arammartirosyann" ${blank}>LinkedIn</a>`,
     footerText: "Арам Мартиросян. Все права защищены.",
+    resume: "Скачать резюме"
   },
 };
